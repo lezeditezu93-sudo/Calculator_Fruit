@@ -1,15 +1,48 @@
-let numberOne = Number(prompt("Введите первое слагаемое"))
-let numberTwo = Number(prompt("Введите второе слагаемое"))
-let needDiscount = Number(prompt("Введите желаемую скидку в %"))
+const result = document.querySelector(".result")
+console.log(result)
 
-let summ = numberOne + numberTwo
-let discount = summ * needDiscount / 100
-let finalPrice = summ - discount
+const numbersOperationsConteiner = document.querySelector(".numbersOperations")
+// console.log(numbersOperationsConteiner)
 
-// console.log(typeof numberOne)
-// console.log(typeof numberTwo)
-// console.log(typeof summ)
-console.log(typeof finalPrice)
-alert("Итоговая стоимость с учетом скидки - " + finalPrice)
+const resultCleaner = document.querySelector(".AC")
+console.log(resultCleaner);
 
-// let summ 
+
+
+
+numbersOperationsConteiner.addEventListener("click", (event)=> {
+    // console.log(event.target.innerHTML)
+    if (event.target.classList.contains("numbers") === true) {
+        // console.log("цифра")
+        result.innerHTML = result.innerHTML + event.target.innerHTML
+
+    }
+
+    else if (event.target.classList.contains("AC") === true) {
+        // console.log("очистить")
+        result.innerHTML = 0
+    }
+
+    else if ((event.target.classList.contains("operations") === true)
+        && (event.target.classList.contains("operationsEquals") === true)) {
+    result.innerHTML = (eval(result.innerHTML));
+    }
+
+    else if (event.target.classList.contains("operations") === true) {
+        console.log("операция")
+        result.innerHTML = result.innerHTML + event.target.innerHTML
+    }
+
+
+    else if (event.target.classList.contains("AC") === true) {
+        console.log("очистить")
+        result.innerHTML = result.innerHTML - result.innerHTML
+    }
+
+    
+})
+
+
+
+
+

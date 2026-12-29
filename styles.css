@@ -27,12 +27,12 @@ body {
 
 .history {
     color: #FFFFFF;
-    font-weight: 400;
+    font-weight: 100;
     font-style: normal;
-    font-size: 64px;
+    font-size: 25px;
     line-height: 100%;
     text-align: end;
-    margin-top: 130px;
+    margin-top: 100px;
     margin-right: 30px;
 }
 
@@ -43,7 +43,7 @@ body {
     font-size: 64px;
     line-height: 100%;
     text-align: end;
-    margin-top: 130px;
+    margin-top: 10px;
     margin-right: 30px;
 }
 
@@ -116,5 +116,8 @@ body {
     display: flex;
     justify-content: center;
     padding-top: 12px; */
-    // Как оцентровать х по высоте по центру. Сейчас делал на глаз
+    /* Как оцентровать х по высоте по центру. Сейчас делал на глаз */
+
+.anyone {
+    background-color: red;
 }
